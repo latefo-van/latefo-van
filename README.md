@@ -13,7 +13,7 @@ J'aime apprendre à travers des projets concrets, expérimenter de nouvelles tec
 
 ## 👩‍💻 À propos de moi
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" alt="Illustration informatique animée">
+<img align="right" width="300" src="./cyber-vanessa.png" alt="Cloud et Cybersécurité">
 
 - 🎓 Étudiante en Bachelor AIS
 - 💼 Stagiaire IT chez Action Logement Services
